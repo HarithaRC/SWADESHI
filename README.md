@@ -35,3 +35,17 @@ AI-Powered Indian Product Discovery, Artisan Connect & Product Origin Transparen
 ## Getting Started
 
 Frontend and backend are kept separate. See individual folders for setup instructions.
+
+## Application Screenshots
+
+### Homepage
+![SWADESHI Homepage](screenshots/homepage.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/adminpage.png)
+
+### Login Page
+![Login Page](screenshots/login%20page.png)
+
+### Signup Page
+![Signup Page](screenshots/signup.png)
