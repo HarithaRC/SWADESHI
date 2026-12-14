@@ -4,6 +4,8 @@
 
 SWADESHI is an AI-powered e-commerce platform that promotes Indian products and supports local artisans. It aims to connect customers directly with artisans, improve product discovery, and provide transparency about product origins through a unified digital experience.
 
+---
+
 ## 🌐 Live Application
 
 **Live Website:** https://swadeshi-theta.vercel.app/
@@ -61,11 +63,14 @@ SWADESHI is an AI-powered e-commerce platform that promotes Indian products and 
 ```text
 SWADESHI/
 │
-├── frontend/              # React + Vite frontend
+├── frontend/                  # React + Vite frontend
 │
-├── backend/               # Node.js + Express backend
+├── backend/                   # Node.js + Express backend
 │
-├── screenshots/           # Application screenshots
+├── documentation/             # Project and CodeZero documentation
+│   └── CODE0-USAGE.md
+│
+├── screenshots/               # Application screenshots
 │   ├── homepage.png
 │   ├── adminpage.png
 │   ├── login page.png
@@ -107,7 +112,7 @@ npm install
 
 Configure the required environment variables in the backend `.env` file.
 
-Start the backend using the available npm script.
+Start the backend using the appropriate script defined in `backend/package.json`.
 
 ```bash
 npm run dev
@@ -153,7 +158,7 @@ Open the local URL displayed by Vite in your browser.
 
 CodeZero was used as an AI-assisted code analysis and review tool during the technical assessment.
 
-The activities included:
+The following activities were performed:
 
 1. Project Architecture Analysis
 2. React Frontend Code Review
@@ -161,7 +166,9 @@ The activities included:
 4. MongoDB Integration Review
 5. Debugging and Testing Review
 
-Detailed documentation:
+These activities focused on understanding the project architecture, reviewing implementation, identifying potential issues, and evaluating possible improvements.
+
+Detailed documentation of the activities is available here:
 
 [View CodeZero Usage Documentation](documentation/CODE0-USAGE.md)
 
@@ -169,7 +176,7 @@ Detailed documentation:
 
 ## 🔒 Environment Variables
 
-Sensitive configuration values such as database credentials, JWT secrets, and API keys are stored in environment files and should not be committed to the public repository.
+Sensitive configuration values such as database credentials, JWT secrets, and API keys should be stored in environment files and should not be committed to the public repository.
 
 Use placeholder values in an `.env.example` file where appropriate.
 
