@@ -80,3 +80,52 @@ test("07 - Password mismatch is rejected", async ({ page }) => {
     "Passwords do not match."
   );
 });
+
+
+test("08 - Login page loads correctly", async ({ page }) => {
+  await page.goto("/login");
+
+  await expect(
+    page.getByRole("heading", { name: "Sign in to your account" })
+  ).toBeVisible();
+
+  await expect(page.locator("#email")).toBeVisible();
+  await expect(page.locator("#password")).toBeVisible();
+  await expect(
+    page.getByRole("button", { name: /sign in/i })
+  ).toBeVisible();
+});
+
+test("09 - Login fields are required", async ({ page }) => {
+  await page.goto("/login");
+
+  await expect(page.locator("#email")).toHaveAttribute("required", "");
+  await expect(page.locator("#password")).toHaveAttribute("required", "");
+});
+
+test("10 - Invalid email format is rejected", async ({ page }) => {
+  await page.goto("/login");
+
+  await page.locator("#email").fill("invalid-email");
+
+  const isValid = await page.locator("#email").evaluate(
+    (element) => element.checkValidity()
+  );
+
+  expect(isValid).toBe(false);
+});
+
+
+
+test("11 - Wrong login credentials are rejected", async ({ page }) => {
+  await page.goto("/login");
+
+  await page.locator("#email").fill("automation.invalid@example.com");
+  await page.locator("#password").fill("WrongPassword@123");
+
+  await page.getByRole("button", { name: /sign in/i }).click();
+
+  await expect(page.getByRole("alert")).toContainText(
+    "Invalid email or password."
+  );
+});
