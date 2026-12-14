@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { ArrowRight, MapPin } from "lucide-react";
 import { Link } from "react-router-dom";
 
-import heroImage from "../../images/Hero image.jpg";
+import heroImage from "../../images/hero image.jpg";
 import "./Hero.css";
 
 const Hero = ({ stats }) => {
